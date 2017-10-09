@@ -4,4 +4,6 @@ We have a large number of new products are added regular, basing on our customer
 
 Chicregina's goal is to make high quality, fashionable, well-made dress at an affordable price. We achieve this by selling online directly tо customers, instead of through traditional reseller channels in physical store. With offices and store fronts in the United States, UK, and South Africa, we are a truly global apparel presence. At here, we respect your feeling and your genuine crave for quality.
 
-[url=http://www.hebeos.no/]hebeos[/url]
+[url=http://www.queenadress.co.uk/princess-prom-dresses.html]Princess 
+
+ Prom Dresses[/url]
